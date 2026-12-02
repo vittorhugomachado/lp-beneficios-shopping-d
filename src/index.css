@@ -17,7 +17,7 @@
   }
 
   ::selection {
-    background: #FF5A1F;
+    background: #fa7422;
     color: #fff;
   }
 
@@ -28,7 +28,7 @@
     background: #111;
   }
   ::-webkit-scrollbar-thumb {
-    background: #FF5A1F;
+    background: #fa7422;
     border-radius: 9999px;
   }
 }
@@ -44,7 +44,7 @@
     inset: 0;
     z-index: 0;
     pointer-events: none;
-    background: #0D3155;
+    background: #d56531;
   }
 
   .site-bg > * {
@@ -53,11 +53,12 @@
   }
 
   .text-gradient-red {
-  background: linear-gradient(
-    135deg,
-    #FF7A3D 0%,
-    #FF5A1F 50%,
-    #E94310 100%
+    background: linear-gradient(
+      135deg,
+      #fdc933 0%,
+      hsl(45, 64%, 51%) 45%,
+      #9c7d21 70%,
+      #fdc933 100%
     );
     background-size: 200% auto;
     -webkit-background-clip: text;
@@ -100,7 +101,7 @@
   }
 
   .btn-red {
-    background: #FF5A1F;
+    background: #fa7422;
     color: #fff;
     font-weight: 600;
     letter-spacing: 0.12em;
@@ -126,13 +127,13 @@
     transform: translateX(100%);
   }
   .btn-red:hover {
-    background: #FF5A1F;
+    background: #fa7422;
     box-shadow: 0 0 40px rgba(250, 116, 34, 0.45);
   }
 
   .btn-outline-red {
     background: transparent;
-    color: #FF5A1F;
+    color: #fa7422;
     border: 1px solid rgba(250, 116, 34, 0.45);
     font-weight: 500;
     letter-spacing: 0.12em;
@@ -141,7 +142,7 @@
   }
   .btn-outline-red:hover {
     background: rgba(198, 29, 34, 0.08);
-    border-color: #FF5A1F;
+    border-color: #fa7422;
   }
 
   .input-red {
@@ -168,7 +169,7 @@
     background: linear-gradient(
       90deg,
       transparent,
-      rgba(255, 90, 31, 0.5),
+      rgba(255, 222, 23, 0.4),
       transparent
     );
   }
@@ -184,7 +185,7 @@ select.input-red option {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #43A9E3;
+  background: #ffd100;
   border-radius: 9999px;
 }
 
